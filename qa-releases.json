@@ -68,25 +68,25 @@
             "active": true,
             "release": {
                 "type": "RC",
-                "number": 5,
-                "sha256_bz2": "8d6080150fd290d6ea9725928040a2dafe564d43d08badbca130d716947264bc",
-                "sha256_gz": "0056e79b4622ed182882fc4cdb22158655703e9c90dccf7509e4500c8e924122",
-                "sha256_xz": "abd7e3a652cfec56a2904abef7e8f37206fa07a8c1505a5a8a9bfdd25a1f1ba9",
-                "date": "05 November 2026",
+                "number": 7,
+                "sha256_bz2": "c3461997f9ad49935e550867f03e6aa13ad589f6ed360bb39a4ae752d482c7cd",
+                "sha256_gz": "68b753e1d45e1417c6874008500de66102963cf0791e8c541211e9386318722e",
+                "sha256_xz": "63dba3b693d2f2689f12d5264d212d7b813acfd56fb375c620d04e1eef4bb00a",
+                "date": "12 November 2026",
                 "baseurl": "https:\/\/downloads.php.net\/~svpernova09\/",
-                "version": "8.6.0RC5",
+                "version": "8.6.0RC7",
                 "files": {
                     "bz2": {
-                        "sha256": "8d6080150fd290d6ea9725928040a2dafe564d43d08badbca130d716947264bc",
-                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC5.tar.bz2"
+                        "sha256": "c3461997f9ad49935e550867f03e6aa13ad589f6ed360bb39a4ae752d482c7cd",
+                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC7.tar.bz2"
                     },
                     "gz": {
-                        "sha256": "0056e79b4622ed182882fc4cdb22158655703e9c90dccf7509e4500c8e924122",
-                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC5.tar.gz"
+                        "sha256": "68b753e1d45e1417c6874008500de66102963cf0791e8c541211e9386318722e",
+                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC7.tar.gz"
                     },
                     "xz": {
-                        "sha256": "abd7e3a652cfec56a2904abef7e8f37206fa07a8c1505a5a8a9bfdd25a1f1ba9",
-                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC5.tar.xz"
+                        "sha256": "63dba3b693d2f2689f12d5264d212d7b813acfd56fb375c620d04e1eef4bb00a",
+                        "path": "https:\/\/downloads.php.net\/~svpernova09\/php-8.6.0RC7.tar.xz"
                     }
                 }
             },
